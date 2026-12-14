@@ -2,7 +2,7 @@
 
 Personal portfolio website built with pure HTML5, CSS3, and vanilla JavaScript. No frameworks, no build steps—just clean code hosted on GitHub Pages.
 
-**[View Live Site →](https://sauraxh-007.github.io/Portfolio-site/)**
+**[View Live Site →](https://sauraxh-007.github.io/saurabh-pandey-portfolio-website/)**
 
 ---
 
